@@ -96,7 +96,7 @@ LRP_VARIANTES = {
     "UV": r"\buv\b(?!\s*-?\s*mune|\s*air|\s*sport)",
     # Anthelios
     "UVMUNE 400": r"\buv\s*-?\s*mune\b|\buvmune\b|\b400\s+oil\b",
-    "OIL CONTROL": r"\boil\s+cont\w*",
+    "OIL CONTROL": r"\btoque\s+seco\b|\bdry\s+touch\b|\boil\s+cont\w*",
     "OIL CORRECT": r"\boil\s+correct\b",
     "AGE CORRECT": r"\bage\s+correct\b",
     "PIGMENT CORRECT": r"\bpigment\s+correct\b",
@@ -105,7 +105,6 @@ LRP_VARIANTES = {
     "CLEAN TO": r"\bclean\s+to\b",
     "SHAKA": r"\bshaka\w*",
     "INVISIBLE": r"\binvis\w*",
-    "TOQUE SECO": r"\btoque\s+seco\b|\bdry\s+touch\b",
     "XL": r"\bxl\b",
     "MINERAL": r"\bmineral\b",
     "DERMOPEDIATRICS": r"\bdermopediatri\w*|\bpediatric\w*|\bkids\b|\binfantil\b|\bninos\b",
